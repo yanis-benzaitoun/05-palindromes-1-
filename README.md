@@ -32,7 +32,7 @@ Le score de test ``ST`` obtenu est le pourcentage de tests réussis. Tant que ce
 
 5️⃣ Lorsque le score de test ``ST`` est satisfaisant, s'intéresser à la [qualité du code](https://perso.esiee.fr/~courivad/courses/utils/sources/python-23-codequality.html).
 
-    $ pylint main.py
+    $
 
 Si le score de qualité ``SQ`` n'est pas maximal, répéter l'étape 5️⃣ en tenant compte des messages dans le terminal
 

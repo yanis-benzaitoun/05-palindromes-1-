@@ -1,11 +1,17 @@
 #### Fonction secondaire
 
-
 def ispalindrome(p):
+    p = str(p).lower()
+    p = p.replace(" ", "")
+    l = len(p)
+    for i in range(l // 2):
+        if p[i] != p[l - i - 1]:
+            return False
+    return True
 
-    # votre code ici
+
+
     
-    return False
 
 #### Fonction principale
 
@@ -18,5 +24,3 @@ def main():
         print(s, ispalindrome(s))
 
 
-if __name__ == "__main__":
-    main()
